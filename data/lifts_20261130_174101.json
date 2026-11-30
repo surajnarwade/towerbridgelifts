@@ -1,0 +1,137 @@
+{
+  "last_updated": "2026-11-30 17:41:01",
+  "lifts": [
+    {
+      "full_date": "Wednesday 2 December 2026",
+      "day": "Wednesday",
+      "date": 2,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "02/12/2026",
+      "time": "19:15",
+      "vessel": "Dixie Queen",
+      "direction": "Upriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Wednesday 2 December 2026",
+      "day": "Wednesday",
+      "date": 2,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "02/12/2026",
+      "time": "19:45",
+      "vessel": "Dixie Queen",
+      "direction": "Downriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Thursday 3 December 2026",
+      "day": "Thursday",
+      "date": 3,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "03/12/2026",
+      "time": "22:45",
+      "vessel": "Dixie Queen",
+      "direction": "Upriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Friday 4 December 2026",
+      "day": "Friday",
+      "date": 4,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "04/12/2026",
+      "time": "00:15",
+      "vessel": "Dixie Queen",
+      "direction": "Downriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Saturday 5 December 2026",
+      "day": "Saturday",
+      "date": 5,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "05/12/2026",
+      "time": "18:45",
+      "vessel": "Dixie Queen",
+      "direction": "Upriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Saturday 5 December 2026",
+      "day": "Saturday",
+      "date": 5,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "05/12/2026",
+      "time": "19:30",
+      "vessel": "Dixie Queen",
+      "direction": "Downriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Saturday 5 December 2026",
+      "day": "Saturday",
+      "date": 5,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "05/12/2026",
+      "time": "23:15",
+      "vessel": "Dixie Queen",
+      "direction": "Upriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Sunday 6 December 2026",
+      "day": "Sunday",
+      "date": 6,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "06/12/2026",
+      "time": "00:00",
+      "vessel": "Dixie Queen",
+      "direction": "Downriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Sunday 13 December 2026",
+      "day": "Sunday",
+      "date": 13,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "13/12/2026",
+      "time": "16:30",
+      "vessel": "Dutch Master",
+      "direction": "Upriver",
+      "vessel_type": "Motor Vessel"
+    },
+    {
+      "full_date": "Thursday 31 December 2026",
+      "day": "Thursday",
+      "date": 31,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "31/12/2026",
+      "time": "19:15",
+      "vessel": "Dixie Queen",
+      "direction": "Upriver",
+      "vessel_type": "Paddle Steamer"
+    },
+    {
+      "full_date": "Thursday 31 December 2026",
+      "day": "Thursday",
+      "date": 31,
+      "month": "December",
+      "year": 2026,
+      "date_dmy": "31/12/2026",
+      "time": "19:45",
+      "vessel": "Dixie Queen",
+      "direction": "Downriver",
+      "vessel_type": "Paddle Steamer"
+    }
+  ]
+}
